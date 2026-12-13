@@ -42,7 +42,35 @@ func main() {
 	// Call the Square() function, save the returned answer, and print it
 	answer := calculator.Square(6)
 	fmt.Println("Square:", answer)
+
+
+	var age int = 20
+	var marks int = 40
+	marks=67
+	fmt.Println(age)
+	fmt.Println(marks)
+
+	name:="Fasiha"
+	fmt.Println(name)
+
+	isAdmin:=true
+	fmt.Println(isAdmin)
+
+	nam:="Fasiha"
+	fmt.Printf("Name: %s",nam)
+
+	num:=5
+	fmt.Printf("Name: %T",num)
+
+	var agge int
+    var namme string
+    var isStudent bool 
+    fmt.Println(agge)
+	fmt.Println(namme)
+	fmt.Println(isStudent)
+
 }
+
 
 // init() is a special function that runs automatically BEFORE main() for setup work.
 // Order: Imported package init() (src) runs FIRST -> main's init() runs SECOND -> main() runs LAST.
