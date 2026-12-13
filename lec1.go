@@ -7,6 +7,8 @@ import (
 	"math"
 	"strings"
 	"time"
+	"golang/src"
+	"golang/calculator"
 )
 
 // Entry point where program execution starts
@@ -30,4 +32,11 @@ func main() {
 
 	// Fetch and print the current local date and time
 	fmt.Println(time.Now())
+
+	src.Something()
+
+	calculator.Add(5,6)
+
+	answer:=calculator.Square(6)
+	fmt.Println("Square:",answer)
 }
