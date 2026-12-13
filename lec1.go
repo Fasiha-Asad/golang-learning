@@ -1,42 +1,51 @@
-// Defines the executable package; Go requires lowercase 'package' and 'main' as the entry point
+
 package main
 
-// Import standard library packages for I/O, math, string manipulation, and time
+// Import built-in packages and our own custom folders/packages
 import (
 	"fmt"
 	"math"
 	"strings"
 	"time"
-	"golang/src"
-	"golang/calculator"
+	"golang/src"        // Our custom 'src' package (its init() runs FIRST before main's init())
+	"golang/calculator" // Our custom 'calculator' package
 )
 
-// Entry point where program execution starts
+// main() is where the program starts running (runs AFTER all init() functions finish)
 func main() {
-	// Print lines of text to standard output
+	// Print simple text messages on the screen
 	fmt.Println("I am learning go")
 	fmt.Println("This is my first language journey")
 
-	// Calculate the square root of 25 (returns float64) using short variable declaration (:=)
+	// Find the square root of 25 (answer is 5) and store it in 'result'
 	result := math.Sqrt(25)
 
-	// Convert the string to all uppercase letters
+	// Change all letters to CAPITAL letters
 	Upper := strings.ToUpper("hello fasiha")
 
-	// Print labeled outputs alongside variable values
+	// Print the results
 	fmt.Println("Square:", result)
 	fmt.Println("InUpper:", Upper)
 
-	// Check if "love" exists inside "I love Go" and print the boolean result (true)
+	// Check if the word "love" is inside "I love Go" (prints true)
 	fmt.Println(strings.Contains("I love Go", "love"))
 
-	// Fetch and print the current local date and time
+	// Print the current date and time
 	fmt.Println(time.Now())
 
+	// Call the Something() function from our 'src' package
 	src.Something()
 
-	calculator.Add(5,6)
+	// Call the Add() function from our 'calculator' package
+	calculator.Add(5, 6)
 
-	answer:=calculator.Square(6)
-	fmt.Println("Square:",answer)
+	// Call the Square() function, save the returned answer, and print it
+	answer := calculator.Square(6)
+	fmt.Println("Square:", answer)
+}
+
+// init() is a special function that runs automatically BEFORE main() for setup work.
+// Order: Imported package init() (src) runs FIRST -> main's init() runs SECOND -> main() runs LAST.
+func init() {
+	fmt.Println("Shop is ready")
 }
