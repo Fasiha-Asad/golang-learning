@@ -69,6 +69,45 @@ func main() {
 	fmt.Println(namme)
 	fmt.Println(isStudent)
 
+	n:=34
+	n=23
+	fmt.Println(n)
+
+	const uni="Szabist"
+	fmt.Println(uni)
+
+	const(
+		university="Szabist" 
+		city="Islamabad"
+		year=2026
+	)
+	fmt.Println(university)
+	fmt.Println(city)
+	fmt.Println(year)
+
+	const(
+		red=iota
+		green
+		blue
+		pink
+	)
+
+	fmt.Println(red)
+	fmt.Println(pink)
+	fmt.Println(blue)
+	fmt.Println(green)
+
+
+	const(
+		a=iota
+		b
+		c
+	)
+
+	fmt.Println(a)
+	fmt.Println(b)
+	fmt.Println(c)
+
 }
 
 
