@@ -26,6 +26,37 @@ func main() {
 
 	fmt.Println("Price:",price)
 	fmt.Println("Percentage",percentage)
+    
+	// bool stores only true or false values.
+	var isStudent bool = true
+	var isAdmin bool= false
+	fmt.Println("Is Student:",isStudent)
+	fmt.Println("Is Admin:",isAdmin)
+    
+	// string stores text values.
+	var name string = "Fasiha"
+	var city string= "Islamabad"
+	fmt.Println("Name:",name)
+	fmt.Println("City:",city)
+
+	var letter byte = 'D'
+	fmt.Println(letter)
+
+    letterr := byte('A')
+	fmt.Println(letterr)
+
+	var l rune = 'ع'
+	fmt.Println(l)
+	fmt.Println(string(l))
+
+	var number int=10
+	var decimal float64 = float64(number)
+	fmt.Println(number)
+	fmt.Println(decimal)
+
+	fmt.Printf("%T\n",number)
+	fmt.Printf("%T\n",decimal)
+
 
 
 }
