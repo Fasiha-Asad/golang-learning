@@ -10,6 +10,7 @@ import (
 	"time"
 	"golang/src"        // Custom 'src' package
 	"golang/calculator" // Custom 'calculator' package
+	"golang/src/notification"
 )
 
 // init() runs automatically BEFORE main() for setup tasks.
@@ -52,6 +53,8 @@ func main() {
 
 	// Print the square result
 	fmt.Println("Square:", answer)
+
+	notification.Notify()
 }
 // In Go, a name starting with a capital letter is exported (accessible from other packages).
 // A name starting with a lowercase letter is unexported (accessible only within its package).
